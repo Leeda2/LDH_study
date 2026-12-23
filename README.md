@@ -6,5 +6,6 @@
 | 주제 | 연습 내용 |
 | --- | --- |
 | [01. 마이페이지 조회와 저장 로직 개선](interview/mypage-service.md) | 30초·1분 답변, MyBatis Mapper와 Service의 역할, SQL 누락 점검, N+1 질문 |
+| [02. 화면 금액과 출력 금액이 다를 때](interview/report-calculation.md) | JavaScript 계산식 유지보수, 출력 SQL과 ClipReport 함수, 반올림 연습 |
 
 먼저 답변을 가리고 본인 말로 설명한 다음, 실제로 수행한 작업과 다시 구현할 때의 개선안을 구분해 봅니다.
